@@ -2,12 +2,12 @@
 
 I turn unmeasured uncertainty into measured risk, so decisions rest on evidence instead of fear of missing out.
 
-Crop science at Seoul National University (with entrepreneurship), now building agent systems and honest, reproducible analysis for insurance and risk.
+Crop science at Seoul National University (with entrepreneurship), now building agent systems and probabilistic forecasts you can check against what happened.
 
 ## Selected work
 
 - **octo** (private). A one-person operating system where agents take work from issue to PR, verification and merge. State rules are checked with TLA+ models and gates, not by a person reading logs.
-- **V-Contents at Vibers AI.** Product-image generation for K-beauty brands: a multi-step Gemini chain, Seedream, background removal and OpenCV text placement on an editable canvas. I wrote 209 of the repository's 289 commits (2025-09 to 2025-10).
+- **V-Contents at Vibers AI.** Product-image generation for K-beauty brands: a multi-step Gemini chain, Seedream, background removal and OpenCV text placement on an editable canvas. I was its lead developer (2025-09 to 2025-11).
 - **[OT1L](https://github.com/Betalgeuse/ot1l).** A Slack community bot for daily "one thing" goals and retrospectives, run by agents with operator review.
 
 ## Experience
